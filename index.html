@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сөйлейік! | Логопедия орталығы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo">🌈 Сөйлейік!</div>
+    <nav>
+        <a href="#home">Басты бет</a>
+        <a href="#about">Біз туралы</a>
+        <a href="#services">Қызметтер</a>
+        <a href="#prices">Бағалар</a>
+        <a href="#contact">Байланыс</a>
+    </nav>
+    <a href="#booking" class="nav-btn">Жазылу</a>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-text">
+        <span class="tag">💗 Балаларға арналған логопедия орталығы</span>
+        <h1>Әдемі сөйлеу<br> <span>бірге басталады!</span></h1>
+        <p>Әр баланың алғашқы сөзі – біздің ортақ қуанышымыз.
+        Ойын арқылы үйреніп, бірге дамимыз!</p>
+        <a href="#booking" class="main-btn">Алғашқы сабаққа жазылу →</a>
+        <div class="mini-info">
+            ⭐ Қызықты сабақтар &nbsp; 💜 Жеке тәсіл
+        </div>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=700"
+        alt="Бақытты бала">
+        <div class="bubble">Сәлем! 👋</div>
+        <div class="star">✨</div>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>Біз туралы 💜</h2>
+    <p>«Сөйлейік!» – балалардың сөйлеу дағдыларын дамытуға
+    бағытталған заманауи логопедия орталығы.</p>
+    <div class="about-cards">
+        <div>🎨<h3>Қызықты сабақтар</h3><p>Ойын арқылы үйрену.</p></div>
+        <div>🧸<h3>Жайлы орта</h3><p>Балаларға арналған көңілді атмосфера.</p></div>
+        <div>🌟<h3>Жеке тәсіл</h3><p>Әр баланың ерекшелігін ескеру.</p></div>
+    </div>
+</section>
+
+<section class="services" id="services">
+    <h2>Біздің қызметтеріміз 🌸</h2>
+    <p>Әр сабақ – жаңа жетістікке қадам!</p>
+    <div class="service-grid">
+        <div class="service-card">
+            <div>🗣️</div>
+            <h3>Дыбыстарды түзету</h3>
+            <p>Дыбыстарды дұрыс айтуға арналған жаттығулар.</p>
+        </div>
+        <div class="service-card">
+            <div>📚</div>
+            <h3>Сөздік қорды дамыту</h3>
+            <p>Жаңа сөздер мен сөйлемдер үйрену.</p>
+        </div>
+        <div class="service-card">
+            <div>🎲</div>
+            <h3>Логопедиялық ойындар</h3>
+            <p>Қызықты ойындар мен тапсырмалар.</p>
+        </div>
+        <div class="service-card">
+            <div>👨‍👩‍👧</div>
+            <h3>Ата-аналарға кеңес</h3>
+            <p>Баланың сөйлеу дамуына қатысты кеңестер.</p>
+        </div>
+    </div>
+</section>
+
+<section class="game" id="game">
+    <h2>🎮 Ойын әлеміне қош келдің!</h2>
+    <p>Суретті көріп, оның атауын таңда!</p>
+    <div class="game-box">
+        <div id="gamePicture">🐱</div>
+        <div id="gameQuestion">Бұл не?</div>
+        <p id="gameScore">⭐ Жұлдызшалар: 0</p>
+        <div class="answers" id="answers"></div>
+        <p id="gameResult">Жауабыңды таңда! 💗</p>
+        <button class="next-btn" onclick="nextGame()">Келесі тапсырма →</button>
+    </div>
+</section>
+
+<section class="prices" id="prices">
+    <h2>Сабақ бағалары 💰</h2>
+    <div class="price-grid">
+        <div class="price-card">
+            <h3>Алғашқы кездесу</h3>
+            <h2>Тегін</h2>
+            <p>Танысу және кеңес беру.</p>
+        </div>
+        <div class="price-card featured">
+            <h3>Жеке сабақ</h3>
+            <h2>5 000 ₸</h2>
+            <p>Жеке логопедиялық сабақ.</p>
+        </div>
+        <div class="price-card">
+            <h3>5 сабақтық пакет</h3>
+            <h2>22 000 ₸</h2>
+            <p>Бес жеке сабақ.</p>
+        </div>
+    </div>
+</section>
+
+<section class="booking" id="booking">
+    <h2>💌 Сабаққа жазылу</h2>
+    <p>Өтінім қалдырыңыз, біз сізбен байланысамыз!</p>
+    <form id="bookingForm">
+        <input type="text" id="parentName" placeholder="Ата-ананың аты" required>
+        <input type="tel" id="phone" placeholder="Телефон нөмірі" required>
+        <input type="text" id="childAge" placeholder="Баланың жасы" required>
+        <select id="service">
+            <option>Дыбыстарды түзету</option>
+            <option>Сөздік қорды дамыту</option>
+            <option>Логопедиялық ойындар</option>
+            <option>Алғашқы кеңес</option>
+        </select>
+        <button type="submit">Өтінім жіберу 💗</button>
+    </form>
+    <p id="formMessage"></p>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Бізбен байланыс 📞</h2>
+    <p>📍 Астана қаласы</p>
+    <p>📞 +7 700 000 00 00</p>
+    <p>📧 soyleik@example.com</p>
+    <p>Instagram: @soyleik_center</p>
+</section>
+
+<footer>
+    <h2>🌈 Сөйлейік!</h2>
+    <p>Әр сөз маңызды, әр бала ерекше!</p>
+    <p>© 2026 Сөйлейік! Логопедия орталығы</p>
+</footer>
+
+<!-- Чат-бот -->
+<button class="chat-button" onclick="toggleChat()">💬</button>
+
+<div class="chat-window" id="chatWindow">
+    <div class="chat-header">
+        🌸 СөйлеAI көмекшісі
+        <button onclick="toggleChat()">✖</button>
+    </div>
+    <div class="chat-content" id="chatContent">
+        <p class="bot-message">Сәлеметсіз бе! 💗 Мен СөйлеAI көмекшісімін. Сізге қалай көмектесе аламын?</p>
+        <button onclick="botReply('Қызметтер')">Қызметтер</button>
+        <button onclick="botReply('Бағалар')">Бағалар</button>
+        <button onclick="botReply('Жазылу')">Сабаққа жазылу</button>
+        <button onclick="botReply('Байланыс')">Байланыс</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
